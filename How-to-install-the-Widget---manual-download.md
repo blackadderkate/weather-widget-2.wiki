@@ -1,4 +1,4 @@
-Download the widget from [The KDE Store](https://store.kde.org/p/1683743) or [Github Releases](https://github.com/blackadderkate/weather-widget-2/releases).
+Download the widget from [The KDE Store](https://store.kde.org/p/1683743) or [my Github Releases page](https://github.com/blackadderkate/weather-widget-2/releases).
 
 - Right-click on the Desktop and select "Add Widgets".<br>
 - At the bottom, select "Get New Widgets".<br>
