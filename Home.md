@@ -4,11 +4,11 @@ You can find documentation on some of the new features of this widget here:
 
 ## How to install the Widget
 
-[Manually](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-Widget---manual-download)
-
 [Using the Discover application](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-widget---using-Discover)
 
 [Using the Add Widget function](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-Widget-using-%22Add-Widgets%22)
+
+[Manually](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-Widget---manual-download)
 
 ## How to add a new Met.No location
 
