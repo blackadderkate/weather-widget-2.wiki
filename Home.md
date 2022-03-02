@@ -8,7 +8,7 @@ You can find documentation on some of the new features of this widget here:
 
 [Using the Add Widget function](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-Widget-using-%22Add-Widgets%22)
 
-[Manually](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-Widget---manual-download)
+[Manually](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-install-the-Widget---manual-download) from [The KDE Store](https://store.kde.org/p/1683743) or [my Github Releases page](https://github.com/blackadderkate/weather-widget-2/releases).
 
 ## How to add a new Met.No location
 
