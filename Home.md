@@ -17,7 +17,7 @@ You can find documentation on some of the new features of this widget here:
 [Manually](https://github.com/blackadderkate/weather-widget-2/wiki/How-to-find-co-ordinates-for-your-location,-if-it-isn't-in-the-Met.No-database).
 
 ## Other useful links:
-[Getting it working on KUbuntu 22.04](#)
+[Getting it working on Kubuntu 22.04LTS](https://github.com/blackadderkate/weather-widget-2/wiki/Getting-the-widget-working-on-Kubuntu-22.04LTS)
 
 [Submit a Bug Report or Feature Request here](https://github.com/blackadderkate/weather-widget-2/issues)
 
