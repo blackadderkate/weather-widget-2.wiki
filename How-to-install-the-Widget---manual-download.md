@@ -6,7 +6,7 @@ Download the widget from [The KDE Store](https://store.kde.org/p/1683743) or [my
 - Select "Install Widget from Local File".<br>
 ![Screenshot_20220219_165029](https://user-images.githubusercontent.com/83865293/154810848-2cf1088e-d642-48fa-aee9-555fbcd44a7a.png).<br><br>
 
-OR
+OR (**Plasma 5 only - may not work in Plasma 6**):
 
 In Konsole, navigate to the folder where you downloaded the widget to.<br><br>
 Install using the following command:<br>
